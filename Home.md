@@ -22,7 +22,7 @@ _**As user selects his mode a file on server automatically created having all th
 
                           * _Compile-Run and Status-bar_
                                   Jquery Ajax event defined in 'init-app.js'
-                                  Response is trigered back in 'app.js'
+                                  The response is triggered back in 'app.js'
                                                                                               
                           * _ Viewing_
                                   Increases the number if a new client is added. 'editor.js' 
@@ -32,3 +32,9 @@ _**As user selects his mode a file on server automatically created having all th
                            - Link
                            - Download
                            - Fork
+
+
+### Conclusion
+             * Database: document
+             * Server event handler: app-main, init-app
+             * Real-time thing: edit-session
