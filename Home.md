@@ -8,19 +8,27 @@ http://sdl30287.labs.teradata.com:8080
 
 2. **Workspace:** 
 
+_**As user selects his mode a file on server automatically created having all the attributes with their default values defined in 'document.js'.**_
+
            **Toolbar-top**
-                           - title { app-main.js }
-                           - Languages { app-main.js, init-app.js, modes.js }
-                           - Compile, Run, Output, Status-bar {
-                                                               
-                                                                
-                           - Viewing
+                           _title_
+                                  On client action is defined in 'edit-session.js'
+                                  UI and server action is being handled in 'app-main.js'
+
+                           _Languages_ 
+                                  On client action is defined in 'edit-session.js'
+                                  UI and server action is being handled in 'app-main.js'
+                                  Values of languages is fetched from 'modes.js'
+
+                          _ Compile-Run and Status-bar_
+                                  Jquery Ajax event defined in 'init-app.js'
+                                  Response is trigered back in 'app.js'
+                                                                                              
+                          _ Viewing_
+                                  Increases the number if a new client is added. 'editor.js' 
 
             **Toolbar-items**
                            - chat {chat.js}
                            - Link
                            - Download
                            - Fork
-
-     _There is a UIHandler defined for all the toolbar items in 'app-main.js'._
-     _All ajax responses are defined in main 'app.js' file._
