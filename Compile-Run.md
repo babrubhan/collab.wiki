@@ -1,4 +1,4 @@
-## UI
+## UI:
 <pre><code># Added two buttons:
     * Compile
     * Run
@@ -7,7 +7,7 @@
 # Added one static box
     * Status bar
 </code></pre>
-## Client Side
+## Client Side:
 <pre><code># Ajax request function for Compile:
    * function btnCompile()
           -> Send Client unique ID
@@ -21,7 +21,7 @@
 <pre><code>Function sendResponse()
           -> update the output on UI
           -> update the Status bar</code></pre>
-## Server Side
+## Server Side:
 
 
 
