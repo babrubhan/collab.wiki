@@ -24,9 +24,3 @@ As the user selects his mode a file on the server automatically created having a
                            - Link
                            - Download
                            - Fork
-
-
-### Conclusion
-             * Database: document
-             * Server event handler: app-main, init-app
-             * Real-time thing: edit-session
