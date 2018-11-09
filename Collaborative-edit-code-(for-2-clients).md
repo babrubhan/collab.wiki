@@ -1,1 +1,1 @@
-![](https://creately.com/diagram/jo868q7f1/73teYoXmLTbVWw2ZnCbYeD9bUUE%3D)
+![Collaboration ](https://goo.gl/2ddMqe)
